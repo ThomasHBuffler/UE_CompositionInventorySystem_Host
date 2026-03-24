@@ -1,0 +1,3 @@
+[submodule "Plugins/ZxyrisInventory"]
+	path = Plugins/ZxyrisInventory
+	url = https://github.com/ThomasHBuffler/UE_CompositionInventorySystem
